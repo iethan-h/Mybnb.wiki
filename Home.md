@@ -1,3 +1,5 @@
 Welcome to the Mybnb wiki!
   # Database Schema
   ![](https://user-images.githubusercontent.com/81453687/142032864-136f22d1-e43a-4d69-af7e-2e345620dfc9.png)
+
+# [User Stories](https://github.com/iethan-h/Mybnb/wiki/User-Stories)
